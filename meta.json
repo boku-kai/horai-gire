@@ -1,0 +1,71 @@
+{
+ "id": "w358",
+ "repo": "horai-gire",
+ "repository": "https://github.com/boku-kai/horai-gire",
+ "title": "蓬莱切",
+ "writer": "伝藤原行成",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1144830",
+   "title": "複製本 (1938 年)",
+   "year": 1938,
+   "source": "https://dl.ndl.go.jp/pid/1144830",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1144830/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1144830/images/002.jpg",
+     "thumb": "ndl/1144830/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/1144830/R0000002",
+     "width": 3744,
+     "height": 2791,
+     "rect": [
+      348,
+      259,
+      2567,
+      2335
+     ]
+    },
+    {
+     "file": "ndl/1144830/images/003.jpg",
+     "thumb": "ndl/1144830/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/1144830/R0000003",
+     "width": 3744,
+     "height": 2791,
+     "rect": [
+      340,
+      259,
+      2575,
+      2348
+     ]
+    },
+    {
+     "file": "ndl/1144830/images/004.jpg",
+     "thumb": "ndl/1144830/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/1144830/R0000004",
+     "width": 3744,
+     "height": 2791,
+     "rect": [
+      1278,
+      294,
+      1289,
+      2321
+     ]
+    }
+   ]
+  }
+ ]
+}
